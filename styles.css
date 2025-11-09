@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #000000;
+  color: #ffffff;
+  line-height: 1.5;
+}
+
+/* Page layout */
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: #450697;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Avatar */
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid rgba(255,255,255,0.12);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Menu Links */
+.menu {
+  width: 100%;
+  text-align: left;
+  padding-left: 10px;
+  margin-top: 6px;
+}
+
+.menu a {
+  display: block;
+  color: rgba(255,255,255,0.95);
+  text-decoration: none;
+  font-weight: 600;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.menu a.active {
+  text-decoration: underline;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 40px 50px;
+}
+
+.name {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.name .first {
+  color: #fafafa;
+}
+
+.name .last {
+  color: #450697;
+  margin-left: 5px;
+}
+
+.contact {
+  color: #f7f7f7;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.summary {
+  color: #ece8e8;
+  max-width: 760px;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* Social Links */
+.social {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: wheat;
+  
+  font-weight: bold;
+  font-size: 8px;
+  text-decoration: none;
+}
+
+/* Content Block */
+.content-block {
+  margin-top: 30px;
+  max-width: 820px;
+}
+
+/* Small decorative dot */
+.decor-dot {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  width: 6px;
+  height: 6px;
+  background-color: #333;
+  border-radius: 50%;
+  opacity: 0.12;
+}
+
+/* Note text */
+.note {
+  margin-top: 30px;
+  color: #9a9a9a;
+  font-size: 13px;
+}
